@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Test Gallery (placeholder)</title>
+<style>
+  body{font-family:Arial;margin:20px;background:#f4f4f4}
+  .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+  .gallery img{width:100%;height:160px;object-fit:cover;border-radius:8px;cursor:pointer}
+</style>
+</head>
+<body>
+  <h2>பொருத்தம் சோதனை — placeholder images</h2>
+  <div class="gallery" id="gallery"></div>
+
+<script>
+const images = [
+  "https://picsum.photos/id/1015/600/400",
+  "https://picsum.photos/id/1016/600/400",
+  "https://picsum.photos/id/1018/600/400",
+  "https://picsum.photos/id/1020/600/400",
+  "https://picsum.photos/id/1015/600/400",
+  "https://picsum.photos/id/1016/600/400",
+  "https://picsum.photos/id/1018/600/400",
+  "https://picsum.photos/id/1020/600/400",
+  "https://picsum.photos/id/1015/600/400",
+  "https://picsum.photos/id/1016/600/400",
+  "https://picsum.photos/id/1018/600/400",
+  "https://picsum.photos/id/1020/600/400"
+];
+const g = document.getElementById('gallery');
+images.forEach(s=>{
+  const img = document.createElement('img');
+  img.src = s;
+  g.appendChild(img);
+});
+</script>
+</body>
+</html>
